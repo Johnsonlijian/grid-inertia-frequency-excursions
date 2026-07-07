@@ -1,0 +1,9 @@
+dataset,provider,url,access,key_required,redistribution_note
+Great Britain outturn inertia/frequency/demand/reserve,NESO Open Data,https://api.neso.energy,public API,no,raw source referenced; derived tables archived where permitted
+Great Britain generation by fuel,Elexon BMRS Insights,https://data.elexon.co.uk,public API,no,raw source referenced; derived tables archived where permitted
+Nordic kinetic energy/frequency/Finnish consumption,Fingrid Open Data,https://data.fingrid.fi,public API,free registration key,raw source referenced; derived tables archived where permitted
+Nordic load/generation/price/interchange,ENTSO-E Transparency Platform,https://transparency.entsoe.eu,public API,free security token,raw source referenced; derived controls archived where permitted
+Ireland frequency and system data,EirGrid Smart Grid Dashboard and CMS,https://www.smartgriddashboard.com; https://cms.eirgrid.ie,public API/files,no,raw source referenced; derived tables archived where permitted
+Historical Ireland frequency,Open Power Grid Frequency Database,https://osf.io/m43tg,public OSF,no,source dataset referenced
+Australia NEM frequency/generation,AEMO NEMWeb and OpenNEM,https://www.nemweb.com.au; https://opennem.org.au,public files/API,no,raw source referenced; derived tables archived where permitted
+Continental Europe frequency/load,Open Power Grid Frequency Database and SMARD,https://osf.io/m43tg; https://www.smard.de,public files/API,no,source dataset referenced

@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+statsmodels
+pyarrow
+matplotlib
+numba
+networkx
+requests
+tqdm

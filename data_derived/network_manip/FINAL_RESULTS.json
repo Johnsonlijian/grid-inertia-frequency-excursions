@@ -1,0 +1,64 @@
+{
+  "network": "IEEE 39-bus New England (10 machines, 46 lines, 19 loads), classical swing, Kron-reduced to internal nodes",
+  "em_modes_Hz": [
+    0.58,
+    1.37
+  ],
+  "em_modes_note": "matches published New England 0.5-1.4 Hz inter-area/local modes",
+  "regime": "white power forcing (tau=2dt) + strong PFR (Kp=8) restoring; COI frequency observable",
+  "baseline": {
+    "Kstar_GVAs": 266.8,
+    "R2_exp": 0.719,
+    "power_alpha": 2.2,
+    "R2_power": 0.864,
+    "decades": 1.67,
+    "n_bins": 9,
+    "K_range": [
+      210,
+      1097
+    ]
+  },
+  "variance_scaling": {
+    "exponent": -0.415,
+    "R2": 0.94,
+    "form": "Var(f_COI) ~ K^-0.415"
+  },
+  "threshold_scaling": {
+    "Kstar_thr": [
+      [
+        0.019,
+        202.0
+      ],
+      [
+        0.022,
+        236.0
+      ],
+      [
+        0.0249,
+        302.0
+      ],
+      [
+        0.0278,
+        470.0
+      ],
+      [
+        0.0308,
+        642.0
+      ]
+    ],
+    "exponent": 2.46,
+    "predicted_ideal_OU": -2.0
+  },
+  "noise_scaling": {
+    "exponent": -0.14,
+    "R2fit": 0.15,
+    "verdict": "FLAT/unconfirmed on COI"
+  },
+  "converter": {
+    "verdict": "direction confirmed (removing inertia raises rate) but non-monotone/saturating; mode-structure changes, not clean aggregate dial",
+    "R2": 0.087
+  },
+  "GB_empirical_raw": {
+    "Kstar": "confounded/flat (R2=0.12) in raw marginal - motivates the controlled sim"
+  }
+}

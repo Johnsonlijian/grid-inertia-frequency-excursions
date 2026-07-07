@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+
+# Submission/private manuscript material
+NC_submission/
+submission_package/
+manuscript*.pdf
+manuscript*.tex
+manuscript*.md
+cover_letter*
+response_to_reviewers*
+rounds/
+logs/
+tmp/
+
+# Raw third-party downloads and large local archives
+data_raw/
+raw/
+downloads/
+data_derived/gb_raw_1s_frequency/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+

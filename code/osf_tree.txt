@@ -1,0 +1,62 @@
+[folder] Data	
+  [folder] Continental Europe	
+    [folder] France	
+      [folder] 2019	
+      [folder] 2018	
+      [folder] 2015	
+      [folder] 2020	
+      [folder] 2017	
+      [folder] 2016	
+      [folder] 2014	
+    [folder] Germany	
+      [folder] 2020	
+      [folder] 2019	
+      [folder] 2018	
+      [folder] 2013	
+      [folder] 2017	
+      [folder] 2015	
+      [folder] 2012	
+      [folder] 2016	
+      [folder] 2014	
+      [folder] 2011	
+  [folder] Independent measurements	
+    [folder] Nordic Grid	
+      [file] norway_NTNU.csv.zip	https://osf.io/download/67fjs/
+      [file] finland_TTY.csv.zip	https://osf.io/download/nfu5d/
+      [file] sweden_LTH.csv.zip	https://osf.io/download/8sp9k/
+      [file] finland_AU.csv.zip	https://osf.io/download/qb3sa/
+      [file] sweden_CTH.csv.zip	https://osf.io/download/prqk8/
+      [file] sweden_KTH.csv.zip	https://osf.io/download/wmuct/
+      [file] sweden_LTU.csv.zip	https://osf.io/download/ar4jn/
+    [folder] Ireland	
+      [file] fdr2017.zip	https://osf.io/download/5rsq9/
+      [file] fdr2014.zip	https://osf.io/download/y9nrh/
+      [file] fdr2015.zip	https://osf.io/download/38fnx/
+      [file] fdr2016.zip	https://osf.io/download/8dqk2/
+    [folder] Hungary	
+      [file] hungary_bekescsaba.png	https://osf.io/download/ue9qs/
+      [file] hungary_gyor.csv.zip	https://osf.io/download/u9ekr/
+      [file] hungary_bekescsaba.csv.zip	https://osf.io/download/pywx7/
+      [file] hungary_gyor.png	https://osf.io/download/hu5xd/
+  [folder] National Grid	
+    [folder] Great Britain	
+      [folder] 2017	
+      [folder] 2015	
+      [folder] 2016	
+      [folder] 2019	
+      [folder] 2014	
+      [folder] 2018	
+      [folder] 2020	
+  [folder] Nordic Grid	
+    [folder] Finland	
+      [folder] 2020	
+      [folder] 2017	
+      [folder] 2016	
+      [folder] 2018	
+      [folder] 2015	
+      [folder] 2019	
+  [folder] Baltic synchronization	
+    [file] Elk.zip	https://osf.io/download/28qre/
+    [file] Kaunas.zip	https://osf.io/download/py9xg/
+    [file] Berlin.zip	https://osf.io/download/tcx6g/
+    [file] Tallinn.zip	https://osf.io/download/n6pc8/

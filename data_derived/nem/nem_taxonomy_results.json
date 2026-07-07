@@ -1,0 +1,98 @@
+{
+ "grid": "AEMO NEM MAINLAND (NSW+QLD+VIC+SA synchronous area)",
+ "span": "202501..202506",
+ "n_periods": 8643,
+ "n_days": 181,
+ "shape": {
+  "n": 3887850,
+  "sd_Hz": 0.02398,
+  "exkurt": -0.374,
+  "hill_top1pct": 5.62,
+  "exc3": 1.05,
+  "exc4": 9.161
+ },
+ "marginal_sd_Hz": 0.02398,
+ "attenuation_marginal": [
+  {
+   "ksigma": 2.0,
+   "thr_Hz": 0.04796,
+   "emp_frac": 0.025998688220996182,
+   "gauss_frac": 0.04550026389635842,
+   "a": 0.571,
+   "n_exceed": 101079
+  },
+  {
+   "ksigma": 2.5,
+   "thr_Hz": 0.05995,
+   "emp_frac": 0.007801484110755302,
+   "gauss_frac": 0.012419330651552318,
+   "a": 0.628,
+   "n_exceed": 30331
+  },
+  {
+   "ksigma": 3.0,
+   "thr_Hz": 0.07194,
+   "emp_frac": 0.0028355003408053296,
+   "gauss_frac": 0.002699796063260207,
+   "a": 1.05,
+   "n_exceed": 11024
+  }
+ ],
+ "glm_up_0.05": {
+  "beta": -1.5498483504890903,
+  "z": -26.663067817055705,
+  "p": 1.262645785068389e-156
+ },
+ "glm_up_0.1": {
+  "beta": -2.8646309863290536,
+  "z": -10.160729321354042,
+  "p": 2.968475184327196e-24
+ },
+ "glm_occ_0.05": {
+  "beta": -2.0399115400697845,
+  "z": -20.36741606528212,
+  "p": 3.254003172565819e-92
+ },
+ "glm_occ_0.1": {
+  "beta": -3.3926094137244256,
+  "z": -10.439425809092429,
+  "p": 1.6379843952924237e-25
+ },
+ "dose": {
+  "proxy": "H-weighted synchronous online generation from DISPATCH_UNIT_SCADA; sync = Fossil(steam/OCGT/CCGT/recip)+Hydro+Biomass; H weights steam4/CCGT5/OCGT3/recip1.5/hydro3; excludes wind,solar,battery(inverter). COVERS ENTIRE MAINLAND synchronous area (unlike DE-in-CE fragment).",
+  "Kmed_MWs_equiv": 64479,
+  "glm_up0.05_canonical_z": -26.66,
+  "glm_up0.05_beta": -1.55,
+  "robustness": {
+   "dose_only_z": -18.22,
+   "plus_demand_z": -26.77,
+   "plus_demand_month_z": -26.66,
+   "plus_demand_month_HOUROFDAY_z": -9.52,
+   "demand_only_no_inertia_z": -0.27,
+   "corr_inertia_demand": 0.879
+  },
+  "sync_share_dose": {
+   "low_share_rate_per_h": 12.97,
+   "high_share_rate_per_h": 1.38,
+   "ratio": 9.39,
+   "note": "excursion rate vs (sync_gen/demand) decile = inertia-per-load = inverse renewable penetration"
+  },
+  "sign": "NEGATIVE (b<0) CONFIRMED \u2014 mechanism replicates a 4th time on a low-inertia system",
+  "verdict": "CONFIRMED. Robust to hour-of-day FE (unlike CE which failed there). Demand-only null."
+ },
+ "regime_placement": {
+  "family": "BOUNDED",
+  "discriminator_a_2sigma": 0.571,
+  "a_2.5sigma": 0.628,
+  "a_3sigma": 1.05,
+  "exkurt": -0.374,
+  "reading": "a<1 at 2-2.5 sigma => excursions Gaussian-suppressed => BOUNDED (with GB a~0.71, IE); NOT diffusive (Nordic a~4.6). NEM is a LOW-INERTIA BOUNDED exemplar: tight mandatory PFR band holds bulk sub-Gaussian despite low inertia. Split becomes 3 bounded (GB,IE,NEM) vs 2 diffusive (Nordic,CE)."
+ },
+ "provenance": {
+  "frequency": "AEMO NEMWeb MMSDM archive, table FPP_REGION_FREQ_MEASURE (Frequency Performance Payments region frequency measure), REGIONID=NSW1 as MAINLAND reference, FREQ_DEVIATION_HZ, ~4-second resolution, near-complete 24h coverage (450 samples/30min). URL pattern: https://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2025/MMSDM_2025_MM/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23FPP_REGION_FREQ_MEASURE%23FILE01%23YYYYMM010000.zip",
+  "inertia_dose": "AEMO NEMWeb MMSDM table DISPATCH_UNIT_SCADA (per-DUID SCADAVALUE MW, 5-min); classified via AEMO NEM Registration & Exemption List (PU and Scheduled Loads sheet). URL: same MMSDM DATA dir, DISPATCH_UNIT_SCADA.",
+  "demand": "AEMO NEMWeb MMSDM table DISPATCHREGIONSUM, TOTALDEMAND per region (INTERVENTION=0), summed over MAINLAND regions NSW1+QLD1+VIC1+SA1, 5-min.",
+  "span": "2025-01-01 .. 2025-06-30 (6 months, 181 days, 8643 usable 30-min periods, 3.89M 4-second frequency samples)",
+  "registration_list": "https://www.aemo.com.au/-/media/files/electricity/nem/participant_information/nem-registration-and-exemption-list.xlsx"
+ }
+}

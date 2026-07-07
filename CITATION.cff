@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript and this software package."
+title: "Grid inertia and frequency-excursion risk reproducibility package"
+authors:
+  - family-names: Ren
+    given-names: Lijian
+    orcid: "https://orcid.org/0000-0003-1629-4368"
+date-released: "2026-07-07"
+version: "0.1.0"
+repository-code: "https://github.com/Johnsonlijian/grid-inertia-frequency-excursions"
+license: MIT
+keywords:
+  - power systems
+  - grid inertia
+  - frequency excursions
+  - stochastic dynamics
+  - reproducibility
+
